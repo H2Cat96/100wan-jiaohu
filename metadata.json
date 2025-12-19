@@ -1,0 +1,7 @@
+{
+  "name": "Detective Entry Challenge",
+  "description": "A Year 2 interactive teaching game where students use microphone interaction and listening skills to identify the correct character.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
