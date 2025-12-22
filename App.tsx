@@ -252,9 +252,9 @@ const App: React.FC = () => {
              className="relative w-full max-w-5xl aspect-video animate-bounce-in cursor-pointer transition-transform hover:scale-105 active:scale-95"
              onClick={handleRetry}
           >
-             <video 
+             <img 
                src={ASSETS.victoryVideo} 
-               autoPlay
+               alt="Victory Animation"
                className="w-full h-full object-contain drop-shadow-2xl"
              />
           </div>

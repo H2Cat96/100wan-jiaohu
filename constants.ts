@@ -19,8 +19,8 @@ export const ASSETS = {
   titleImg: '1nxTRhh6dP4gcsoUbVKmwuTXlbPg-gdFq',
   startBtn: '1UR6LNdArh6D8yi5NQUDWU-ogmyFtcDub',
   notebookImg: '19vns7T9-ku670Ov9o2DcgMzq9aMI4_tS',
-  // Replaced static image with video, added BGM
-  victoryVideo: 'https://raw.githubusercontent.com/H2Cat96/game/42f2c9ec51529c74ea35e1deb0eea2c1ac94f0dc/%E6%B8%B8%E6%88%8F%E7%BB%93%E7%AE%97%E9%A1%B5%E9%9D%A2%E5%8A%A8%E8%B5%B7%E6%9D%A5.mp4',
+  // Replaced video with GIF
+  victoryVideo: 'https://raw.githubusercontent.com/H2Cat96/game/3d1b13e9563a7a12df3b65c91b32dcdf0d9954b2/12%E6%9C%8822%E6%97%A5.gif',
   bgm: 'https://raw.githubusercontent.com/H2Cat96/game/42f2c9ec51529c74ea35e1deb0eea2c1ac94f0dc/%E7%8E%8B%E5%BE%B7%E5%85%B5%20-%20%E7%AB%A5%E8%AF%9D%E5%8D%A1%E9%80%9A%E6%B8%B8%E6%88%8F.mp3',
 };
 
